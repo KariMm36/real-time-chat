@@ -87,17 +87,7 @@ This spins up a PostgreSQL container named `chat_postgres` mapping to port `5432
     ```bash
     npm install
     ```
-3.  Create or verify the `.env` configuration file in the `server` folder:
-    ```env
-    PORT=3001
-    JWT_SECRET=super_secret_chat_token_key_123!
-    PGUSER=postgres
-    PGPASSWORD=postgres
-    PGHOST=localhost
-    PGDATABASE=chat_app
-    PGPORT=5432
-    ```
-4.  Start the development server (runs with `nodemon` for auto-reloading):
+3.  Start the development server (runs with `nodemon` for auto-reloading):
     ```bash
     npm run dev
     ```
